@@ -1,0 +1,3 @@
+{
+  "extends": "@algo-visualizer/config/tsconfig.base.json"
+}
